@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Saeed AlAkbari portfolio</title>
+<meta name="description" content="Saeed AlAkbari, customer success for B2B software. Results, AI agents and automation, experience and certifications.">
+<meta property="og:title" content="Saeed AlAkbari, customer success for B2B software">
+<meta property="og:description" content="Results, AI agents and automation, experience and certifications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saeedmukalla.github.io/">
+<meta property="og:image" content="https://saeedmukalla.github.io/img/saeed.jpg">
+<link rel="canonical" href="https://saeedmukalla.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0f2a43;--mint:#7fe0cf;--coral:#ff8370;--bg:light-dark(#fff,#0a1c2d);--ink:light-dark(#0f2a43,#eaf3f5);--soft:light-dark(#4a6075,#a9bdcb);--line:light-dark(#cfdae2,#29425a);--field:light-dark(#7fe0cf,#12544f);--onfield:light-dark(#0f2a43,#f0fffb);--link:light-dark(#0b6b60,#7fe0cf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans",sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}h3{font-size:20px;font-weight:500;line-height:1.3}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.dark{background:var(--navy);color:#eef6f7}.field{background:var(--field);color:var(--onfield)}
+.soft{color:var(--soft)}
+.hero{padding-top:20px;padding-bottom:36px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:clamp(24px,4vw,48px)}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,29vw,360px);gap:28px 56px;align-items:center}.me{display:block;width:100%;height:auto;border-radius:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--mint);color:#0f2a43;font-weight:600;text-decoration:none;margin-top:18px}
+.chart{margin-top:clamp(28px,4vw,48px)}
+.bars{display:grid;grid-template-columns:repeat(40,minmax(0,1fr));height:clamp(210px,30vw,310px)}
+.bars button{position:relative;border:0;padding:0;background:none;cursor:pointer}
+.bars i{position:absolute;left:12%;right:12%;background:var(--mint);opacity:.75}
+.bars .risk i{background:var(--coral);opacity:1}.bars button:hover i{opacity:1}
+.bars [aria-pressed=true]{background:#ffffff1f}.bars [aria-pressed=true] i{opacity:1}
+.read{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px 56px;border-top:1px solid #ffffff40;padding-top:18px;margin-top:8px}
+.read h3{margin-bottom:4px}.note{font-size:15px;color:#b9cbd6}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+.nums b{display:block;font:700 clamp(38px,5.4vw,66px)/1 Alexandria,sans-serif;margin-bottom:10px}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:36px}.pairs h3{margin-bottom:6px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-bottom:36px}.case h2{margin-bottom:14px}
+dl{margin:0;display:grid;gap:14px}dt{font-weight:600}dd{margin:0}
+.w{display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:4px 16px;align-items:center;margin-bottom:12px}.w div{background:var(--navy);color:#fff;border-radius:3px;padding:3px 8px;font-weight:600;font-size:15px}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.tags li{background:var(--field);color:var(--onfield);padding:8px 14px;border-radius:6px;font-weight:600;font-size:16px}
+.sub{margin:40px 0 16px}.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.flow li{background:var(--navy);color:#eef6f7;padding:18px;border-radius:6px;font-size:16px}.flow b{display:block;font:500 20px/1.3 Alexandria,sans-serif;color:var(--mint);margin-bottom:6px}
+.status{margin-top:16px;padding:12px 16px;border:1px solid currentColor;border-radius:6px;font-size:16px}
+.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;margin:0;list-style:none}
+.reel li{flex:0 0 min(330px,82%);scroll-snap-align:start}
+.reel button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.reel img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.reel p{margin-top:10px;font-size:16px}
+.ctl{display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap}.ctl span{flex:1 1 260px;font-size:16px}
+.ctl button,dialog button{min-height:44px;padding:0 16px;border-radius:6px;border:1px solid currentColor;background:none;color:inherit;font:600 16px "IBM Plex Sans",sans-serif;cursor:pointer}
+.jobs{list-style:none;margin:32px 0 0;padding:0}.jobs li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 40px;padding:22px 0;border-top:1px solid var(--line)}
+.jobs time{color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}.two ul{margin:14px 0 0;padding-left:20px}.two li{margin-bottom:8px}
+dialog{border:0;border-radius:10px;padding:14px;background:var(--bg);color:var(--ink);max-width:min(94vw,760px)}dialog::backdrop{background:#04101ccc}
+dialog img{display:block;max-width:100%;width:auto;height:auto;max-height:78vh;margin:12px auto 0}
+@media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.intro,.read,.case,.pairs,.two,.jobs li{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.me{width:200px;order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band dark hero"><div class="in">
+<nav aria-label="Sections"><a href="#results">Results</a><a href="#ai">AI and automation</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="intro"><div><h1>Saeed AlAkbari, customer success for B2B software</h1><p style="margin-top:20px">I look after enterprise accounts in HR, payroll and fintech software: onboarding, adoption, integrations and renewals. I also build AI agents and scheduled automations with Claude.</p>
+<a class="btn" href="https://www.linkedin.com/in/saeedalakbari/" target="_blank" rel="noopener">Message me on LinkedIn</a></div><img class="me" src="img/saeed.jpg" width="900" height="900" alt="Portrait of Saeed AlAkbari"></div></div></header>
+<main>
+<section class="band field" id="results"><div class="in"><h2>Results at Jisr, 2021 to 2025</h2>
+<p style="margin-top:12px">Jisr is a Saudi HR, payroll and spend-management platform. I was the accountable owner for my accounts, from go-live to renewal.</p>
+<div class="nums"><div><b>105+</b>enterprise accounts owned</div><div><b>96%</b>renewal rate</div><div><b>27%+</b>account growth</div><div><b>96%</b>customer satisfaction, as primary contact for 4,000+ users</div></div></div></section>
+<section class="band"><div class="in"><h2>Work behind those numbers</h2><div class="pairs">
+<div><h3>A renewal saved by fixing the ledger</h3><p>I traced a NetSuite general-ledger mapping issue in a payroll integration to its cause and resolved it. The client renewed and sent a letter of appreciation.</p></div>
+<div><h3>Health scores that trigger action</h3><p>I built account health scores in Vitally from usage, adoption, ticket volume, engagement and sentiment, and tied them to save playbooks and escalation plans.</p></div>
+<div><h3>26 product improvements from customer feedback</h3><p>I prioritized them with Product and Engineering, then went back to the customers who had raised them.</p></div>
+<div><h3>Acting team leader for a team of 10</h3><p>I trained the team on payroll and transaction processing and supervised their daily work.</p></div></div></div></section>
+<section class="band dark" id="ai"><div class="in"><div class="case" style="margin-bottom:0"><h2>AI agents and automation</h2><p>I build agents and scheduled automations with Claude. They find, check and rank information, and a person makes the decision. The chart shows why this matters in customer success: a calm total can hide customers who are leaving.</p></div>
+<div class="chart"><div class="bars" id="bars" role="group" aria-label="Six-month change in message volume for 40 fictional customers"></div>
+<div class="read"><div><h3>The total fell 4%. Seven customers fell 20% or more.</h3><p class="note">Each bar is one customer's change in message volume over six months. Sample data: all 40 customers are fictional. Select a bar.</p></div><div id="read" aria-live="polite"></div></div></div>
+</div></section>
+<section class="band field" id="automation"><div class="in"><div class="case" style="margin-bottom:0"><div><h2>Automations I run</h2><p>I set these up with Claude for my own work: written instructions for each agent, a schedule, connected apps and clear limits on what an agent may do alone.</p></div>
+<div><h3>How I keep them reliable</h3><p style="margin-top:6px">Every figure needs a source, a failed step is reported, and nothing is published or sent to another person without my decision.</p></div></div>
+<h3 class="sub">Daily content research, every morning at 9:00</h3>
+<ol class="flow"><li><b>Find</b>Looks for three to five topics in e-commerce, fintech and online work, each with an original source and date.</li><li><b>Verify</b>Checks each topic and grades it as verified, partly verified, unverified or rejected.</li><li><b>Measure</b>Pulls the last seven days of audience figures from Metricool when they are available.</li><li><b>Report</b>Updates the idea log and dashboard, then emails me the daily report.</li><li><b>Decide</b>I choose the topic. Production starts only after that.</li></ol>
+<div class="pairs"><div><h3>Job-listing watch, twice a day</h3><p>Searches new listings, checks each against written criteria, skips anything already seen and logs the reason. It messages me only when something fits.</p></div>
+<div><h3>Reusable skills and connected apps</h3><p>I keep custom Claude skills for social content and video editing. My Claude workspace connects to Gmail, Google Sheets, Google Drive, Notion, Canva, Metricool, Buffer and Zapier.</p></div></div></div></section>
+<section class="band dark" id="agents"><div class="in"><div class="case"><div><h2>Four agents for one customer success manager</h2><p>A concept for a bulk-messaging platform that sends SMS campaigns, one-time passwords and email. The agents watch the numbers. The manager talks to customers, and nothing is sent without approval.</p>
+<p class="status">Design concept, not a live system. The screens are mock-ups and the customers are fictional.</p></div>
+<dl><div><dt>Nabd, customer health</dt><dd>Scores every customer out of 100 and sends five priority calls each Sunday, with reasons.</dd></div><div><dt>Rasd, usage and delivery</dt><dd>Flags falling volume, weak one-time password delivery and rejected sender names.</dd></div><div><dt>Raseed, balance and renewal</dt><dd>Warns before a prepaid balance runs out and messages stop.</dd></div><div><dt>Qalam, drafting</dt><dd>Writes the follow-up message for the manager to edit or approve.</dd></div></dl></div>
+<div class="gal" data-g="a"></div></div></section>
+<section class="band" id="health"><div class="in"><div class="case"><div><h2>A health score for payroll software</h2><p>Logins are easy to count and easy to misread: a customer may log in often because payroll keeps going wrong. This score gives logins the least weight.</p><p style="margin-top:12px">Testing the first version changed it. Ranking by score alone put an account renewing in 20 days in third place, so renewals within 90 days now count 1.5 times.</p>
+<p class="status">Prototype tested on 30 fictional accounts with randomly generated data.</p></div>
+<div id="weights"><h3 style="margin-bottom:16px">Points out of 100</h3></div></div>
+<div class="gal" data-g="h"></div></div></section>
+<section class="band field" id="experience"><div class="in"><h2>Experience</h2><ul class="jobs" style="--line:color-mix(in srgb,currentColor 35%,transparent);--soft:currentColor">
+<li><time>2021 to present</time><div><h3>Founder, KASA</h3><p>My own small freight business, run alongside employment: air, ocean and land shipping from China and Saudi Arabia to Saudi Arabia and Yemen. About 100 shipments a month, working with carriers and forwarders.</p></div></li>
+<li><time>Jul to Aug 2026</time><div><h3>Customer Success Manager, T2</h3><p>Enterprise clients in banking, financial services and insurance. Discovery sessions, success plans and adoption plans.</p></div></li>
+<li><time>Jul 2025 to Jul 2026</time><div><h3>Customer Success Consultant, Applus+</h3><p>Owned the Jisr platform from the customer's side: payroll for 3,000+ employees, configuration, the SAP accounting integration and redesigned expense workflows.</p></div></li>
+<li><time>Oct 2021 to Jun 2025</time><div><h3>Customer Success Specialist, Jisr</h3><p>Senior from January 2025. Onboarding, renewals, business reviews, and NetSuite and SAP integrations.</p></div></li>
+<li><time>Sep 2020 to Oct 2021</time><div><h3>Electrical and Instrumentation Engineer, Arabian Yemen Cement</h3><p>Supervised installation and commissioning of control systems during a plant expansion.</p></div></li>
+<li><time>Jul 2020 to Jul 2021</time><div><h3>Customer Success Consultant, eToro</h3><p>Part-time and remote. Onboarded institutional clients across MENA in Arabic and English.</p></div></li></ul></div></section>
+<section class="band"><div class="in two"><div><h2>Certifications and education</h2><ul><li><b>SAP Technology Consultant Professional Certificate</b>, SAP on Coursera, August 2026. Seven courses, including customer discovery, designing and implementing an SAP solution, and a hands-on project</li><li>The Payroll Professional, ADP on Coursera, January 2025</li><li>Ask Questions to Make Data-Driven Decisions, Google on Coursera, February 2023</li><li>Foundations: Data, Data, Everywhere, Google on Coursera, January 2023</li><li>B.Sc. Electrical and Electronics Engineering, KFUPM, 2018. First Prize, Saudi Aramco EE Design Expo</li></ul></div>
+<div><h2>Tools and languages</h2><ul><li>Customer success: Vitally, HubSpot, Jira</li><li>AI and automation: Claude agents, scheduled tasks, custom skills and app connectors; Zapier</li><li>Platforms: Jisr, SAP, NetSuite, Odoo</li><li>Reporting: Excel, Power BI, Google Sheets</li><li>Arabic (native), English (fluent)</li></ul></div></div>
+<div class="in"><h3 class="sub">Skills covered in my SAP, ADP and Google courses</h3><ul class="tags"><li>Client discovery and solution design</li><li>Stakeholder engagement and communication</li><li>Requirements gathering and documentation</li><li>Business analysis with spreadsheets</li><li>Data handling and automation in Excel</li><li>Project scoping and planning</li></ul></div></section>
+</main>
+<footer class="band dark" id="contact"><div class="in"><h2>Based in Riyadh, working in Arabic and English</h2><a class="btn" href="https://www.linkedin.com/in/saeedalakbari/" target="_blank" rel="noopener">Message me on LinkedIn</a><p style="margin-top:22px"><a href="mailto:saeedalakbari@gmail.com">saeedalakbari@gmail.com</a></p><p style="margin-top:8px"><a href="tel:+966508833728">+966 508 833 728</a></p><p style="margin-top:8px">linkedin.com/in/saeedalakbari</p></div></footer>
+<dialog id="dlg" aria-label="Enlarged slide"><button id="shut">Close</button><img id="big" alt=""></dialog>
+<script>{
+const $=i=>document.getElementById(i);
+/* name, sector, change %, OTP delivery %, days to renewal, health score */
+const D=[["Al Rowad Schools", "education", -39, 95.3, 46, 18],
+["Dar Furniture", "furniture", -40, 92.0, 71, 21],
+["Shifa Pharmacies", "pharmacies", -33, 94.3, 54, 26],
+["Nebras Academy", "education", -47, 94.4, 250, 29],
+["Haraj AlMadina", "online marketplace", -35, 92.5, 228, 19],
+["Masar Car Rental", "car rental", -20, 91.2, 271, 31],
+["Anaqa Store", "fashion", -25, 94.1, 98, 31],
+["Pay Solutions", "fintech", 14, 95.1, 26, 72],
+["AlWaha Mall", "malls", 4, 94.9, 205, 63],
+["Yusr Finance", "finance", 6, 93.3, 299, 63],
+["Waraq Enab Restaurants", "restaurants", -5, 98.3, 60, 82],
+["Delivery Food", "delivery app", -6, 97.2, 262, 77],
+["Ruya Eye Center", "healthcare", -7, 99.0, 250, 82],
+["Rawaa Clinics", "healthcare", -11, 97.4, 239, 85],
+["Iqama Stays", "hotel booking", -6, 99.1, 177, 82],
+["Himaya Insurance", "insurance", 3, 97.2, 148, 85],
+["Barq Delivery", "delivery app", 1, 97.6, 236, 89],
+["Lamsa Salons", "beauty", 10, 97.6, 107, 89],
+["Fresh Greens", "online grocery", -3, 98.2, 89, 94],
+["Pure Water Co.", "water distribution", 2, 98.7, 54, 93],
+["Balsam Hospital", "healthcare", -3, 99.2, 120, 90],
+["East Basket", "online store", -1, 98.7, 100, 92],
+["Rukkab", "ride sharing", 12, 97.4, 41, 96],
+["Bir AlKhair Society", "nonprofit", 2, 99.3, 208, 94],
+["Mahara Platform", "e-learning", 5, 99.3, 149, 94],
+["Naqd Wallet", "fintech", 14, 97.7, 18, 97],
+["Aqar Plus", "real estate", 3, 98.4, 109, 96],
+["Sahm Shipping", "logistics", 9, 99.4, 231, 97],
+["Court Booking", "sports", 8, 97.2, 298, 97],
+["Najm Events", "events and ticketing", -1, 99.2, 101, 97],
+["Loyalty Cards", "loyalty programs", 0, 98.4, 192, 97],
+["Deira Markets", "retail", 0, 98.4, 73, 100],
+["Quwa Club", "sports clubs", 8, 97.4, 242, 100],
+["Diqqa Labs", "medical labs", 3, 99.1, 180, 100],
+["Bin Waheel", "cafes", 8, 98.7, 298, 100],
+["Digital Horizon Bank", "fintech", 9, 97.9, 27, 100],
+["AlMusafir Travel", "travel", 5, 97.7, 60, 100],
+["Fanni Repairs", "home services", 3, 98.7, 12, 100],
+["Fast Fuel", "fuel stations", 9, 97.8, 130, 100],
+["Cash Back", "fintech", 6, 98.2, 207, 100]].sort((a,b)=>a[2]-b[2]);
+const max=15,min=-50,y=v=>(max-v)/(max-min)*100;
+$('bars').innerHTML=D.map((d,i)=>`<button class="${d[2]<=-20?'risk':''}" data-i="${i}" aria-pressed="false" aria-label="${d[0]}, ${d[2]}%"><i style="top:${d[2]>0?y(d[2]):y(0)}%;height:${Math.max(Math.abs(d[2])/(max-min)*100,.8)}%"></i></button>`).join('');
+const pick=i=>{const d=D[i];document.querySelectorAll('#bars button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+$('read').innerHTML=`<h3>${d[0]}, ${d[1]}: ${d[2]>0?'+':''}${d[2]}%</h3><p>Health score ${d[5]} out of 100. One-time password delivery ${d[3]}% (target 98%). Renewal in ${d[4]} days.</p>`};
+$('bars').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};
+pick(D.findIndex(d=>d[0]==='Al Rowad Schools'));
+$('weights').innerHTML+=[['Payroll runs on time, without manual fixes',30],['Stable system owner on the customer side',20],['Type of support tickets',20],['Use of paid features',20],['Number of logins',10]].map(w=>`<div class="w"><span>${w[0]}</span><span><div style="width:${w[1]/30*100}%">${w[1]}</div></span></div>`).join('');
+const G={a:[['agents-team','The team: what each agent watches'],['data-flow','Planned data flow: messaging platform, HubSpot, agents, then the manager'],['sunday-list','Sunday, 8:00: five customers to call, and why'],['usage-alert','A customer who never complained, with volume down 39%'],['balance-draft','Low balances, and a drafted message waiting for approval'],['portfolio-view','The whole portfolio: a calm total hiding seven sharp drops']],
+h:[['health-list','The weekly list: 30 accounts, five calls'],['health-weights','How the 100 points are divided'],['health-account','One account: the score, the reasons and the next step'],['health-lessons','Two lessons from testing on sample accounts']]};
+document.querySelectorAll('.gal').forEach(g=>{g.innerHTML=`<div class="ctl"><span>Slides are in Arabic, with English captions. Select one to enlarge.</span><button data-d="-1">Previous</button><button data-d="1">Next</button></div><ul class="reel" tabindex="0" aria-label="Project slides">${G[g.dataset.g].map(s=>`<li><button aria-label="Enlarge: ${s[1]}"><img src="img/${s[0]}.webp" alt="${s[1]}" width="1080" height="1350"></button><p>${s[1]}</p></li>`).join('')}</ul>`;
+const r=g.querySelector('.reel'),go=d=>r.scrollBy({left:d*(r.firstElementChild.offsetWidth+20),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+g.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>go(+b.dataset.d));
+r.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}};
+r.onclick=e=>{const m=e.target.closest('button')?.querySelector('img');if(m){$('big').src=m.src;$('big').alt=m.alt;$('dlg').showModal()}}});
+$('shut').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+}</script></body></html>

@@ -69,6 +69,11 @@ dialog img{display:block;max-width:100%;width:auto;height:auto;max-height:78vh;m
 @media(max-width:1000px){.flow,.flow.four{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){html{scroll-padding-top:104px}nav{gap:0}nav a{min-height:44px;padding:0 9px;font-size:16px}nav a:first-child{margin-inline-start:0}nav{margin:0 -9px}.cards{grid-template-columns:minmax(0,1fr)}.intro,.read,.case,.pairs,.two,.jobs li{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.me{width:200px;order:-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.nums b,[data-n]{position:relative}.nums number-flow{--number-flow-mask-height:.12em;margin:-.12em 0}
+nav{position:relative}nav.live a[aria-current]{border-color:transparent}.mark{position:absolute;top:0;left:0;height:3px;background:var(--mint);pointer-events:none}
+.flow b{position:relative;padding-bottom:8px}.line{position:absolute;inset:auto 0 0;height:3px;background:var(--mint);transform-origin:left}[dir=rtl] .line{transform-origin:right}
+.copy{min-height:44px;min-width:128px;margin-inline-start:12px;padding:0 14px;border-radius:6px;border:1px solid #ffffff66;background:none;color:inherit;font:600 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;transition:background-color .2s,color .2s}.copy span{display:inline-block}.copy [hidden],.copy[hidden]{display:none}.copy.ok{background:var(--mint);color:#0f2a43}
 h1,h2{line-height:1.35}h3,.flow b,.cards b{line-height:1.5}body{line-height:1.75}[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 </style></head><body>
 <div class="top" id="top"><nav aria-label="الصفحات"><a href="#home">الرئيسية</a><a href="#projects">المشاريع</a><a href="#ai">وكلاء الذكاء</a><a href="#automation">الأتمتة</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#contact">التواصل</a><a class="lang" href="../" lang="en" hreflang="en">English</a></nav></div>
@@ -79,7 +84,7 @@ h1,h2{line-height:1.35}h3,.flow b,.cards b{line-height:1.5}body{line-height:1.75
 <section class="band go" id="explore" data-view="home"><div class="in"><h2>انتقل مباشرة إلى ما تحتاجه</h2><ul class="cards"><li><a href="#projects"><b>المشاريع</b>إعداد الرواتب، والربط المحاسبي، والنموذج التشغيلي للفريق</a></li><li><a href="#ai"><b>وكلاء الذكاء</b>أربعة وكلاء ومؤشر لصحة العملاء، مع نماذج للشاشات</a></li><li><a href="#automation"><b>الأتمتة</b>المهام المجدولة التي أشغّلها باستخدام Claude</a></li><li><a href="#experience"><b>الخبرات</b>الوظائف من 2018 إلى اليوم</a></li><li><a href="#skills"><b>المهارات</b>الشهادات والأدوات واللغات</a></li><li><a href="#contact"><b>التواصل</b>البريد والجوال وLinkedIn</a></li></ul></div></section>
 <section class="band field" id="results" data-view="home"><div class="in"><h2>نتائجي في جسر، من 2021 إلى 2025</h2>
 <p style="margin-top:12px">جسر منصة سعودية لإدارة الموارد البشرية والرواتب والمصروفات. كنت المسؤول المباشر عن حساباتي من التشغيل حتى التجديد.</p>
-<div class="nums"><div><b>105+</b>حساب شركة تحت مسؤوليتي</div><div><b>96%</b>نسبة التجديد</div><div><b>27%+</b>نمو الحسابات</div><div><b>96%</b>رضا العملاء، وكنت جهة التواصل الأولى لأكثر من 4,000 مستخدم</div></div></div></section>
+<div class="nums"><div><b data-num="105" data-suf="+">105+</b>حساب شركة تحت مسؤوليتي</div><div><b data-num="96" data-suf="%">96%</b>نسبة التجديد</div><div><b data-num="27" data-suf="%+">27%+</b>نمو الحسابات</div><div><b data-num="96" data-suf="%">96%</b>رضا العملاء، وكنت جهة التواصل الأولى لأكثر من 4,000 مستخدم</div></div></div></section>
 <section class="band" id="work" data-view="home"><div class="in"><h2>العمل وراء هذه الأرقام</h2><div class="pairs">
 <div><h3>تجديد أنقذه تصحيح دفتر الأستاذ</h3><p>تتبعت خطأ في ربط حسابات دفتر الأستاذ في NetSuite ضمن تكامل الرواتب حتى وصلت إلى سببه وحللته. جدد العميل وأرسل خطاب شكر.</p></div>
 <div><h3>مؤشرات صحة تقود إلى إجراء</h3><p>بنيت في Vitally مؤشرات لصحة الحسابات من الاستخدام والتبني وعدد التذاكر والتفاعل وانطباع العميل، وربطتها بخطط للاحتفاظ بالعميل وخطط للتصعيد.</p></div>
@@ -129,7 +134,7 @@ h1,h2{line-height:1.35}h3,.flow b,.cards b{line-height:1.5}body{line-height:1.75
 <div class="in"><h3 class="sub">مهارات اكتسبتها من دورات SAP وADP وGoogle</h3><ul class="tags"><li>استكشاف احتياج العميل وتصميم الحلول</li><li>التواصل مع أصحاب المصلحة</li><li>جمع المتطلبات وتوثيقها</li><li>تحليل الأعمال بجداول البيانات</li><li>معالجة البيانات وأتمتتها في Excel</li><li>تحديد نطاق المشاريع وتخطيطها</li></ul></div></section>
 <div class="next" id="next" hidden><div class="in"><a href="#home"></a></div></div>
 </main>
-<footer class="band dark" id="contact"><div class="in"><h2>مقيم في الرياض، وأعمل بالعربية والإنجليزية</h2><a class="btn" href="https://www.linkedin.com/in/saeedalakbari/" target="_blank" rel="noopener">راسلني على LinkedIn</a><p style="margin-top:22px"><a href="mailto:saeedalakbari@gmail.com">saeedalakbari@gmail.com</a></p><p style="margin-top:8px"><a href="tel:+966508833728">+966 508 833 728</a></p><p style="margin-top:8px">linkedin.com/in/saeedalakbari</p></div></footer>
+<footer class="band dark" id="contact"><div class="in"><h2>مقيم في الرياض، وأعمل بالعربية والإنجليزية</h2><a class="btn" href="https://www.linkedin.com/in/saeedalakbari/" target="_blank" rel="noopener">راسلني على LinkedIn</a><p style="margin-top:22px"><a href="mailto:saeedalakbari@gmail.com">saeedalakbari@gmail.com</a> <button class="copy" type="button" data-copy="saeedalakbari@gmail.com" hidden><span>نسخ البريد</span><span role="status" hidden>تم نسخ البريد</span></button></p><p style="margin-top:8px"><a href="tel:+966508833728">+966 508 833 728</a> <button class="copy" type="button" data-copy="+966508833728" hidden><span>نسخ الرقم</span><span role="status" hidden>تم نسخ الرقم</span></button></p><p style="margin-top:8px">linkedin.com/in/saeedalakbari</p></div></footer>
 <dialog id="dlg" aria-label="شريحة مكبرة"><button id="shut">إغلاق</button><img id="big" alt=""></dialog>
 <script>{
 const $=i=>document.getElementById(i);
@@ -177,7 +182,7 @@ const D=[["مدارس الرواد", "تعليم", -39, 95.3, 46, 18],
 const max=15,min=-50,y=v=>(max-v)/(max-min)*100;
 $('bars').innerHTML=D.map((d,i)=>`<button class="${d[2]<=-20?'risk':''}" data-i="${i}" aria-pressed="false" aria-label="${d[0]}، ${d[2]}%"><i style="top:${d[2]>0?y(d[2]):y(0)}%;height:${Math.max(Math.abs(d[2])/(max-min)*100,.8)}%"></i></button>`).join('');
 const pick=i=>{const d=D[i];document.querySelectorAll('#bars button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
-$('read').innerHTML=`<h3>${d[0]}، ${d[1]}: ⁦${d[2]>0?'+':''}${d[2]}%⁩</h3><p>درجة الصحة ${d[5]} من 100. تسليم رموز التحقق ${d[3]}% (الهدف 98%). الأيام المتبقية للتجديد: ${d[4]}.</p>`};
+$('read').innerHTML=`<h3>${d[0]}، ${d[1]}: <span dir="ltr" data-k="change" data-n="${d[2]}">${d[2]>0?'+':''}${d[2]}%</span></h3><p>درجة الصحة <span data-k="score" data-n="${d[5]}">${d[5]}</span> من 100. تسليم رموز التحقق <span data-k="otp" data-n="${d[3]}">${d[3]}%</span> (الهدف 98%). الأيام المتبقية للتجديد: <span data-k="days" data-n="${d[4]}">${d[4]}</span>.</p>`};
 $('bars').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};
 pick(D.findIndex(d=>d[0]==='مدارس الرواد'));
 $('weights').innerHTML+=[['تشغيل الرواتب في موعدها دون تصحيح يدوي',30],['استقرار مسؤول النظام لدى العميل',20],['نوع تذاكر الدعم',20],['استخدام المزايا المدفوعة',20],['عدد مرات الدخول',10]].map(w=>`<div class="w"><span>${w[0]}</span><span><div style="width:${w[1]/30*100}%">${w[1]}</div></span></div>`).join('');
@@ -197,7 +202,9 @@ tabs.forEach((a,i)=>i===n?a.setAttribute('aria-current','page'):a.removeAttribut
 document.title=v==='home'?title:tabs[n].textContent+' | '+title;
 const nx=$('next'),l=nx.querySelector('a');nx.hidden=v==='home'||v==='contact';if(tabs[n+1]){l.href='#'+V[n+1];l.textContent='التالي: '+tabs[n+1].textContent}
 if(el&&!V.includes(id))el.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'});
-if(!first){const h=(el||$(v)).querySelector('h1,h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}};
+if(!first){const h=(el||$(v)).querySelector('h1,h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+document.dispatchEvent(new Event('view'))};
 addEventListener('hashchange',()=>show());show(true);
 $('shut').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
-}</script></body></html>
+}</script>
+<script type="module" src="../js/motion.js"></script></body></html>
